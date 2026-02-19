@@ -1,0 +1,94 @@
+/* Header & Footer */
+.header, .footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Center main content */
+.main-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+}
+
+/* Card style for calculator */
+.calculator-card {
+  background: linear-gradient(to right, #f0f8ff, #e6f7ff);
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  width: 350px;
+}
+
+/* Labels and text */
+.label {
+  font-weight: bold;
+  margin: 0.5rem 0;
+}
+
+/* Highlighted text */
+.highlight {
+  color: #2E75B6;
+  font-weight: bold;
+}
+
+/* Letter grade colors dynamic via style binding */
+.grade {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Status box */
+.status {
+  margin-top: 1rem;
+  padding: 0.5rem;
+  border-radius: 8px;
+  font-weight: bold;
+  color: white;
+}
+
+.passing {
+  background-color: green;
+}
+
+.failing {
+  background-color: red;
+}
+
+/* Input styling */
+input[type="text"], input[type="number"] {
+  padding: 0.4rem;
+  margin: 0.3rem 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 80%;
+}
+
+/* Button styling */
+button {
+  padding: 0.5rem 1rem;
+  margin: 0.5rem;
+  border-radius: 5px;
+  border: none;
+  background-color: #2E75B6;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+.summary {
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  font-weight: bold;
+  margin-top: 20px;
+  transition: 0.4s ease;
+}

@@ -1,0 +1,47 @@
+<!-- Header -->
+<header class="header">
+  <h1>🎓 Grade Calculator</h1>
+</header>
+
+<!-- Main content -->
+<main class="main-content">
+  <div class="calculator-card">
+    <!-- String Interpolation -->
+    <p class="label">Name: <span class="highlight">{{ studentName }}</span></p>
+    <p class="label">Score: <span class="highlight">{{ score }}</span></p>
+    <p class="label">Letter Grade: 
+      <span [style.color]="gradeColor" class="grade">{{ getLetterGrade() }}</span>
+    </p>
+
+    <!-- Property Binding -->
+    <input type="number" [max]="100" placeholder="Enter Score">
+
+    <button [disabled]="score < 0 || score > 100">Submit</button>
+
+    <!-- Event Binding -->
+    <input type="number" (input)="onScoreInput($event)" placeholder="Update Score">
+    <p class="label">Updated Score: <span class="highlight">{{ score }}</span></p>
+
+    <!-- Two-Way Binding -->
+    <input type="text" [(ngModel)]="studentName" placeholder="Enter Name">
+    <p class="label">Hello, <span class="highlight">{{ studentName }}</span>!</p>
+
+    <!-- Attribute Binding -->
+    <table border="1">
+      <tr>
+        <td [attr.colspan]="colSpan">Student Summary</td>
+      </tr>
+    </table>
+    <input type="number" [attr.aria-label]="'Student Score Input'">
+
+    <!-- Class Binding -->
+    <div [class.passing]="score >= 60" [class.failing]="score < 60" class="status">
+      Status: {{ score >= 60 ? 'Passing' : 'Failing' }}
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <p>&copy; 2026 Grade Calculator App</p>
+</footer>

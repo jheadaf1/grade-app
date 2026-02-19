@@ -1,12 +1,10 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { GradeCalculatorComponent } from './grade-calculator/grade-calculator.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  standalone: true,
+  imports: [GradeCalculatorComponent],
+  template: `<app-grade-calculator></app-grade-calculator>`
 })
-export class AppComponent {
-  title = 'grade-app';
-}
+export class AppComponent {}
